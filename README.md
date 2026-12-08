@@ -71,3 +71,9 @@ This project is not affiliated with or endorsed by Activision or Neversoft.
 Boots, plays the menus and Story Mode with correct rendering. Tested on one machine. The save fix
 has not had a full play test yet. Known limits: frame rate depends heavily on the render
 resolution, and occasional hitches remain.
+
+## Licence
+
+The port's own code in this repository is under the MIT License, see `LICENSE`. That licence does
+not cover the game, its files or the code generated from them, none of which are included, nor the
+ReXGlue SDK, which has its own licence.
