@@ -1,0 +1,8 @@
+# Game files and anything derived from them never go in the repository.
+/game/
+/generated/
+/analysis/
+# Build output and the SDK copy.
+/out/
+/tools/rexglue/
+*.log
